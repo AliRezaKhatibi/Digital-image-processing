@@ -1,2 +1,30 @@
+# Digital Image Processing
+
+An educational repository focused on digital image processing and computational approaches to working with digital images.
+
+## Explore
+
+Browse the repository files to find available examples and implementation material. This repository is intended as a learning resource for students interested in image processing and computer vision.
+
+## Suggested study path
+
+1. Image representation and pixel values
+2. Intensity transformations and histograms
+3. Spatial filtering and noise reduction
+4. Edge detection and image analysis
+
+This study path is a suggested curriculum, not a claim that every topic is already implemented here.
+
+## Getting started
+
+```bash
+git clone https://github.com/AliRezaKhatibi/Digital-image-processing.git
+cd Digital-image-processing
+```
+
+Inspect the files and their imports to identify required dependencies.
+
+## Original description
+
 # Digital-image-processing
 Digital image processing is a branch of digital signal processing that tries to use and apply image processing computer algorithms in digital images.
