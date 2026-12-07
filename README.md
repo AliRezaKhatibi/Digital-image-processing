@@ -35,3 +35,11 @@ Digital image processing is a branch of digital signal processing that tries to 
 - OpenCV commonly reads color images in BGR order, while Matplotlib expects RGB. Convert explicitly before displaying.
 - Convert unsigned 8-bit arrays to a floating-point type before arithmetic that may overflow or produce negative values. State whether intensities use `[0, 255]` or `[0, 1]`.
 - When comparing filters, keep the same input image and report kernel size, boundary handling, and output scaling.
+
+## Runnable example
+
+With NumPy installed, run [`examples/image_arithmetic.py`](examples/image_arithmetic.py) from the repository root:
+
+```bash
+python examples/image_arithmetic.py
+```
