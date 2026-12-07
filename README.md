@@ -9,6 +9,9 @@ This repository is intended as a learning resource for students interested in im
 - [Noise Removal](Noise%20Removal/)
 - [RGB Channel Adjustment in Images](RGB%20Channel%20Adjustment%20in%20Images/)
 - [Resizing](Resizing/)
+- [Separation of color channels (RGB)](Separation%20of%20color%20channels%28RGB%29/)
+- [Switch RGB channels](Switch%20RGB%20channels/)
+- [Red-to-blue intensity conversion](red_to_blue_intensity_conversion/)
 
 Inspect individual files for dependencies and input-image requirements.
 
