@@ -28,3 +28,10 @@ Inspect the files and their imports to identify required dependencies.
 
 # Digital-image-processing
 Digital image processing is a branch of digital signal processing that tries to use and apply image processing computer algorithms in digital images.
+
+## Image array conventions
+
+- Grayscale images typically have shape `(height, width)`; color arrays commonly have shape `(height, width, channels)`.
+- OpenCV commonly reads color images in BGR order, while Matplotlib expects RGB. Convert explicitly before displaying.
+- Convert unsigned 8-bit arrays to a floating-point type before arithmetic that may overflow or produce negative values. State whether intensities use `[0, 255]` or `[0, 1]`.
+- When comparing filters, keep the same input image and report kernel size, boundary handling, and output scaling.
