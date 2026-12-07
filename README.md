@@ -4,7 +4,13 @@ An educational repository focused on digital image processing and computational 
 
 ## Explore
 
-Browse the repository files to find available examples and implementation material. This repository is intended as a learning resource for students interested in image processing and computer vision.
+This repository is intended as a learning resource for students interested in image processing and computer vision. Start with the existing material in these directories:
+
+- [Noise Removal](Noise%20Removal/)
+- [RGB Channel Adjustment in Images](RGB%20Channel%20Adjustment%20in%20Images/)
+- [Resizing](Resizing/)
+
+Inspect individual files for dependencies and input-image requirements.
 
 ## Suggested study path
 
